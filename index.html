@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi San Valentín? 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Corazones y peonias cayendo -->
+    <div class="falling-container" id="fallingContainer"></div>
+
+    <div class="container">
+        <!-- Mensaje dinámico -->
+        <h1 class="title" id="mainTitle">¿Quieres ser mi San Valentín? 💕</h1>
+
+        <!-- Imagen central dinámica -->
+        <div class="image-container">
+            <img id="mainImage" src="images/initial-love-bear.gif" alt="Propuesta romántica">
+        </div>
+
+        <!-- Mensaje adicional cuando dice "No" -->
+        <p class="warning-message" id="warningMessage"></p>
+
+        <!-- Botones de respuesta -->
+        <div class="buttons-container" id="buttonsContainer">
+            <button class="btn btn-yes" id="yesBtn">Claro que sí 💖</button>
+            <button class="btn btn-no" id="noBtn">No</button>
+        </div>
+
+        <!-- Mensaje final (oculto inicialmente) -->
+        <div class="final-message" id="finalMessage">
+            <h2>¡Sabía que dirías que sí! 💕</h2>
+            <p>¡Seremos el mejor San Valentín de todos! 🥰</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
