@@ -14,7 +14,9 @@ Una página web romántica e interactiva para hacer una propuesta de San Valent�
 
 ## 🚀 Demo en Vivo
 
-🔗 [Ver página en vivo aquí](#) _(se agregará después de desplegar)_
+🔗 **[Ver página en vivo aquí](https://mazemirror.github.io/san-valentin-proposal/)**
+
+📦 **[Ver código en GitHub](https://github.com/MazeMirror/san-valentin-proposal)**
 
 ## 🎯 Cómo Usar
 
@@ -27,7 +29,7 @@ Una página web romántica e interactiva para hacer una propuesta de San Valent�
 
 ```bash
 # Clona el repositorio
-git clone https://github.com/[tu-usuario]/san-valentin-proposal.git
+git clone https://github.com/MazeMirror/san-valentin-proposal.git
 
 # Navega al directorio
 cd san-valentin-proposal
